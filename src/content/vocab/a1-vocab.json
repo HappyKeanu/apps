@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vocab-a1-001-1",
+    "lessonId": "a1-001-greetings",
+    "accent": "southern",
+    "word": "Chào",
+    "reading": "chào",
+    "translation": "hello",
+    "toneInfo": "dipping tone (hỏi)",
+    "exampleSentence": "Chào bạn, bạn khỏe không?",
+    "audioAssetId": "southern-word-chao-001",
+    "tags": ["greeting", "basic"]
+  },
+  {
+    "id": "vocab-a1-001-2",
+    "lessonId": "a1-001-greetings",
+    "accent": "southern",
+    "word": "Cảm ơn",
+    "reading": "cảm ơn",
+    "translation": "thank you",
+    "toneInfo": "falling tone (huyền)",
+    "exampleSentence": "Cảm ơn bạn đã giúp tôi.",
+    "audioAssetId": "southern-word-cam-on-001",
+    "tags": ["politeness", "basic"]
+  }
+]

@@ -1,0 +1,19 @@
+node_modules/
+.expo/
+.expo-shared/
+web-build/
+build/
+*.log
+*.DS_Store
+.env
+.env.*
+**/*.db
+**/*.sqlite
+.expo/cache/
+.expo/native/
+
+# Android
+android/
+
+# iOS
+ios/

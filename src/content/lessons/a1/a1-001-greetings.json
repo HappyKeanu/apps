@@ -1,0 +1,75 @@
+{
+  "id": "a1-001-greetings",
+  "levelId": "a1",
+  "moduleId": "a1-001",
+  "accent": "southern",
+  "title": "Greetings & Introductions",
+  "slug": "greetings",
+  "summary": "Learn basic Southern Vietnamese greetings, polite expressions, and how to introduce yourself.",
+  "durationMinutes": 12,
+  "audioAssetIds": ["southern-word-chao-001", "southern-sentence-hello-001", "southern-tone-drill-001"],
+  "vocabulary": [
+    {
+      "id": "vocab-a1-001-1",
+      "lessonId": "a1-001-greetings",
+      "accent": "southern",
+      "word": "Chào",
+      "reading": "chào",
+      "translation": "hello",
+      "toneInfo": "dipping tone (hỏi)",
+      "exampleSentence": "Chào bạn, bạn khỏe không?",
+      "audioAssetId": "southern-word-chao-001",
+      "tags": ["greeting", "basic"]
+    },
+    {
+      "id": "vocab-a1-001-2",
+      "lessonId": "a1-001-greetings",
+      "accent": "southern",
+      "word": "Cảm ơn",
+      "reading": "cảm ơn",
+      "translation": "thank you",
+      "toneInfo": "falling tone (huyền)",
+      "exampleSentence": "Cảm ơn bạn đã giúp tôi.",
+      "audioAssetId": "southern-word-cam-on-001",
+      "tags": ["politeness", "basic"]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "sentence-a1-001-1",
+      "text": "Chào bạn, bạn khỏe không?",
+      "translation": "Hello friend, how are you?",
+      "audioAssetId": "southern-sentence-hello-001"
+    }
+  ],
+  "grammarNotes": [
+    "In Southern Vietnamese, 'khỏe không?' is often used to ask 'how are you?' with a relaxed tone."
+  ],
+  "toneDrills": [
+    {
+      "id": "tone-a1-001-1",
+      "lessonId": "a1-001-greetings",
+      "accent": "southern",
+      "title": "Hỏi vs. Ngã",
+      "description": "Compare the tones in 'Chào' and 'Cháo' for Southern pronunciation.",
+      "prompt": "Listen and repeat the difference.",
+      "correctAnswers": ["Chào", "Cháo"],
+      "audioAssetId": "southern-tone-drill-001",
+      "type": "tone-identification",
+      "tags": ["tone", "minimal-pair"]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "id": "quiz-a1-001-1",
+        "type": "multiple-choice",
+        "prompt": "What does 'Cảm ơn' mean?",
+        "options": ["hello", "thank you", "goodbye"],
+        "correctOption": 1
+      }
+    ]
+  },
+  "createdAt": "2026-05-18T00:00:00.000Z",
+  "updatedAt": "2026-05-18T00:00:00.000Z"
+}

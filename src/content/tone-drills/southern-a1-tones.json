@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tone-a1-001-1",
+    "lessonId": "a1-001-greetings",
+    "accent": "southern",
+    "title": "Hỏi vs. Ngã",
+    "description": "Listen for the difference in tone between Chào and Cháo.",
+    "prompt": "Which word uses the hỏi tone?",
+    "correctAnswers": ["Chào"],
+    "audioAssetId": "southern-tone-drill-001",
+    "type": "tone-identification",
+    "tags": ["tone", "minimal-pair"]
+  }
+]

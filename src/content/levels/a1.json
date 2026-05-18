@@ -1,0 +1,8 @@
+{
+  "id": "a1",
+  "title": "A1 Beginner",
+  "description": "Start with Southern Vietnamese survival phrases and pronunciation.",
+  "cefrGroup": "Basic",
+  "order": 1,
+  "moduleIds": ["a1-001", "a1-002"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "a2",
+  "title": "A2 Beginner Plus",
+  "description": "Build confidence with everyday conversations and more vocabulary.",
+  "cefrGroup": "Basic",
+  "order": 2,
+  "moduleIds": ["a2-001", "a2-002"]
+}

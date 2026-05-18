@@ -1,0 +1,9 @@
+{
+  "id": "northern",
+  "code": "northern",
+  "name": "Northern Vietnamese",
+  "description": "Placeholder for future Hanoi accent content.",
+  "enabled": false,
+  "isDefault": false,
+  "placeholder": true
+}

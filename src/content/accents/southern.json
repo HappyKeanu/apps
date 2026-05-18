@@ -1,0 +1,9 @@
+{
+  "id": "southern",
+  "code": "southern",
+  "name": "Southern Vietnamese",
+  "description": "Saigon accent, Southern pronunciation, and regional expressions.",
+  "enabled": true,
+  "isDefault": true,
+  "placeholder": false
+}
